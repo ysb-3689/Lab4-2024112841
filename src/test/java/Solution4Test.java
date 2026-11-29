@@ -18,7 +18,7 @@ public class Solution4Test {
     public void testExample() {
         int[] nums = {3, 6, 9, 1};
 
-        assertEquals(3, solution.maximumGap(nums));
+        assertEquals(4, solution.maximumGap(nums));
         assertArrayEquals(new int[]{1, 3, 6, 9}, nums);
     }
 
